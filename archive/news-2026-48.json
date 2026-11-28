@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "updatedLabel": "November 28, 2026",
+    "dataDate": "2026-11-28",
+    "window": "Nov 22-28, 2026",
+    "themes": "Chat Models Reach Daily Workflows, AI Capital Shifts to Efficiency and Infrastructure, Policy Targets Child-Facing AI, Agent Tooling Adds Review and Coordination"
+  },
+  "news": [
+    {
+      "category": "OpenAI",
+      "date": "2026-11-23",
+      "title": "GPT-6.2 moves into ChatGPT's main chat tab",
+      "summary": "OpenAI began rolling GPT-6.2 into ChatGPT for paid tiers, citing stronger image understanding, complex instruction following, and web research performance.",
+      "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceLabel": "OpenAI",
+      "rating": 5,
+      "tags": ["Models", "ChatGPT", "Multimodal", "Web Search"]
+    },
+    {
+      "category": "Anthropic",
+      "date": "2026-11-24",
+      "title": "Claude artifacts become installable desktop apps",
+      "summary": "Anthropic launched a beta that turns Claude artifacts into Mac and Windows apps with configurable permissions, connectors, notifications, and automatic updates.",
+      "source": "https://claude.com/resources/articles/install-as-app",
+      "sourceLabel": "Anthropic",
+      "rating": 5,
+      "tags": ["Claude", "Artifacts", "Desktop Apps", "Connectors"]
+    },
+    {
+      "category": "Microsoft",
+      "date": "2026-11-23",
+      "title": "Microsoft Foundry adds human annotation for agent evaluations",
+      "summary": "Microsoft put human annotation for agent evaluations into public preview, letting reviewers rate traces and build curated golden datasets with task-specific rubrics.",
+      "source": "https://azure.microsoft.com/en-us/updates?id=581358",
+      "sourceLabel": "Microsoft Azure",
+      "rating": 5,
+      "tags": ["Foundry", "Evaluation", "Agents", "Governance"]
+    },
+    {
+      "category": "Business",
+      "date": "2026-11-23",
+      "title": "Amazon agrees to buy Decart's AI optimization technology",
+      "summary": "Amazon agreed to acquire the Decart Optimization Stack and its engineering team to improve inference efficiency and performance across custom silicon including Trainium.",
+      "source": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+      "sourceLabel": "Amazon",
+      "rating": 4,
+      "tags": ["Acquisition", "Inference", "Trainium", "Optimization"]
+    },
+    {
+      "category": "Business",
+      "date": "2026-11-23",
+      "title": "Hyperscaler AI spending forecasts stop climbing",
+      "summary": "Wall Street analysts held capital-spending forecasts steady after earnings, signaling that AI infrastructure growth may depend increasingly on clearer monetization evidence.",
+      "source": "https://www.axios.com/2026/11/23/ai-spending-slowdown",
+      "sourceLabel": "Axios",
+      "rating": 4,
+      "tags": ["Capital Spending", "Hyperscalers", "Markets", "Monetization"]
+    },
+    {
+      "category": "Business",
+      "date": "2026-11-27",
+      "title": "OpenAI countersues Apple in trade secrets dispute",
+      "summary": "OpenAI accused Apple of taking confidential device information and pressuring shared suppliers as competition intensifies around AI-enabled consumer hardware.",
+      "source": "https://au.investing.com/news/stock-market-news/openai-countersues-apple-for-stealing-trade-secrets-ft-reports-4799208",
+      "sourceLabel": "Reuters",
+      "rating": 4,
+      "tags": ["Legal", "Hardware", "Competition", "Trade Secrets"]
+    },
+    {
+      "category": "Infrastructure",
+      "date": "2026-11-23",
+      "title": "Applied Digital signs $5.4 billion hyperscaler lease",
+      "summary": "Applied Digital signed an 18-year lease for 150 megawatts of AI data center capacity, lifting its contracted base-term revenue above $41 billion.",
+      "source": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-26-054002/0001493152-26-054002.pdf",
+      "sourceLabel": "Applied Digital",
+      "rating": 4,
+      "tags": ["Data Centers", "Capacity", "Hyperscalers", "Infrastructure"]
+    },
+    {
+      "category": "Infrastructure",
+      "date": "2026-11-27",
+      "title": "Trainium3 runs LTX-2.5 video generation near API speed",
+      "summary": "Hugging Face optimized LTX-2.5 across 32 Trainium3 NeuronCores to generate a 10-second audiovisual clip in 22 to 23 seconds after model loading.",
+      "source": "https://huggingface.co/blog/video-trainium3",
+      "sourceLabel": "Hugging Face",
+      "rating": 4,
+      "tags": ["Trainium3", "Video Generation", "Inference", "Optimization"]
+    },
+    {
+      "category": "Policy",
+      "date": "2026-11-24",
+      "title": "New York pauses AI chatbot toy sales for five years",
+      "summary": "New York enacted a five-year moratorium on manufacturing, distributing, and selling children's toys with embedded AI chatbots, effective after 90 days.",
+      "source": "https://www.wxxinews.org/new-york-public-news-network/2026-11-24/new-york-bans-ai-chatbot-toys",
+      "sourceLabel": "New York Public News Network",
+      "rating": 4,
+      "tags": ["Regulation", "Child Safety", "Chatbots", "New York"]
+    },
+    {
+      "category": "Dev Tools",
+      "date": "2026-11-23",
+      "title": "Claude Ship automates pull request review and repair",
+      "summary": "Anthropic launched Claude Ship in beta with agents that review pull requests, repair failures and conflicts, and apply repository-defined approval policies.",
+      "source": "https://claude.com/resources/articles/introducing-claude-ship",
+      "sourceLabel": "Anthropic",
+      "rating": 5,
+      "tags": ["Claude Code", "Code Review", "Pull Requests", "Agents"]
+    },
+    {
+      "category": "Dev Tools",
+      "date": "2026-11-24",
+      "title": "Codex CLI 0.172 adds lazy MCP startup and per-tool approvals",
+      "summary": "OpenAI's Codex CLI release adds deferred startup for eligible MCP servers, tool-specific approval reviewers, task navigation, and stronger remote-session recovery.",
+      "source": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+      "sourceLabel": "OpenAI GitHub",
+      "rating": 4,
+      "tags": ["Codex", "MCP", "Approvals", "CLI"]
+    },
+    {
+      "category": "Agents",
+      "date": "2026-11-26",
+      "title": "Hugging Face publishes a reproducible agent swarm workflow",
+      "summary": "Hugging Face released a practical multi-agent training example that compares communication gains against extra compute at matched budgets using TRL and Jobs.",
+      "source": "https://huggingface.co/blog/training-swarms",
+      "sourceLabel": "Hugging Face",
+      "rating": 4,
+      "tags": ["Multi-Agent", "TRL", "Evaluation", "Training"]
+    }
+  ]
+}

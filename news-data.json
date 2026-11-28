@@ -1,130 +1,130 @@
 {
   "meta": {
-    "updatedLabel": "November 21, 2026",
-    "dataDate": "2026-11-21",
-    "window": "Nov 15-21, 2026",
-    "themes": "Frontier Platforms Expand Model Choice, AI Capital Spending Faces Market Tests, Compute Moves to New Architectures, Agent Tooling Adds Controls and Evaluation"
+    "updatedLabel": "November 28, 2026",
+    "dataDate": "2026-11-28",
+    "window": "Nov 22-28, 2026",
+    "themes": "Chat Models Reach Daily Workflows, AI Capital Shifts to Efficiency and Infrastructure, Policy Targets Child-Facing AI, Agent Tooling Adds Review and Coordination"
   },
   "news": [
     {
       "category": "OpenAI",
-      "date": "2026-11-17",
-      "title": "OpenAI introduced GPT-6.2 Astra and Sol in ChatGPT Work and Codex",
-      "summary": "Astra targets complex research and software work, while Sol combines reasoning with speed and efficiency; both models entered preview in Work and Codex desktop.",
+      "date": "2026-11-23",
+      "title": "GPT-6.2 moves into ChatGPT's main chat tab",
+      "summary": "OpenAI began rolling GPT-6.2 into ChatGPT for paid tiers, citing stronger image understanding, complex instruction following, and web research performance.",
       "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "sourceLabel": "OpenAI",
       "rating": 5,
-      "tags": ["GPT-6.2 Astra", "GPT-6.2 Sol", "Codex", "Professional Work", "Model Release"]
+      "tags": ["Models", "ChatGPT", "Multimodal", "Web Search"]
+    },
+    {
+      "category": "Anthropic",
+      "date": "2026-11-24",
+      "title": "Claude artifacts become installable desktop apps",
+      "summary": "Anthropic launched a beta that turns Claude artifacts into Mac and Windows apps with configurable permissions, connectors, notifications, and automatic updates.",
+      "source": "https://claude.com/resources/articles/install-as-app",
+      "sourceLabel": "Anthropic",
+      "rating": 5,
+      "tags": ["Claude", "Artifacts", "Desktop Apps", "Connectors"]
     },
     {
       "category": "Microsoft",
-      "date": "2026-11-17",
-      "title": "Microsoft expanded Foundry model choice and offered licensed MAI weights",
-      "summary": "Microsoft brought GPT-6.2 and Meta's latest models to Foundry and announced MAI Licensed Weights for trusted customers through its Frontier organization.",
-      "source": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
-      "sourceLabel": "Microsoft",
+      "date": "2026-11-23",
+      "title": "Microsoft Foundry adds human annotation for agent evaluations",
+      "summary": "Microsoft put human annotation for agent evaluations into public preview, letting reviewers rate traces and build curated golden datasets with task-specific rubrics.",
+      "source": "https://azure.microsoft.com/en-us/updates?id=581358",
+      "sourceLabel": "Microsoft Azure",
       "rating": 5,
-      "tags": ["Microsoft Foundry", "MAI Models", "Licensed Weights", "Frontier Models", "Enterprise AI"]
+      "tags": ["Foundry", "Evaluation", "Agents", "Governance"]
     },
     {
-      "category": "Google",
-      "date": "2026-11-18",
-      "title": "Gemini 4 Neon became generally available in GitHub Copilot",
-      "summary": "Google's agentic coding model reached Copilot surfaces with faster startup, lower per-task token cost, and fewer unrequested changes than Gemini 4 Carbon.",
-      "source": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/",
-      "sourceLabel": "GitHub",
+      "category": "Business",
+      "date": "2026-11-23",
+      "title": "Amazon agrees to buy Decart's AI optimization technology",
+      "summary": "Amazon agreed to acquire the Decart Optimization Stack and its engineering team to improve inference efficiency and performance across custom silicon including Trainium.",
+      "source": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+      "sourceLabel": "Amazon",
       "rating": 4,
-      "tags": ["Gemini 4 Neon", "GitHub Copilot", "Agentic Coding", "Tool Use", "Model Choice"]
+      "tags": ["Acquisition", "Inference", "Trainium", "Optimization"]
     },
     {
       "category": "Business",
-      "date": "2026-11-20",
-      "title": "Anthropic closed its IPO and a $26 billion private placement",
-      "summary": "Anthropic's offering raised about $93.5 billion gross, while a concurrent placement with seven chip and cloud companies lifted total gross proceeds to $119.5 billion.",
-      "source": "https://www.anthropic.com/news/ipo-close",
-      "sourceLabel": "Anthropic",
-      "rating": 5,
-      "tags": ["Anthropic", "IPO", "Capital Markets", "Private Placement", "AI Financing"]
-    },
-    {
-      "category": "Business",
-      "date": "2026-11-17",
-      "title": "Nvidia reported $107.6 billion in quarterly data center revenue",
-      "summary": "Nvidia's fiscal third-quarter revenue reached $115.8 billion, up 103% year over year, as data center revenue rose 110% and Vera Rubin NVL72 began shipping.",
-      "source": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
-      "sourceLabel": "Nvidia",
-      "rating": 5,
-      "tags": ["Nvidia", "Earnings", "Data Center", "Vera Rubin", "AI Demand"]
-    },
-    {
-      "category": "Business",
-      "date": "2026-11-20",
-      "title": "Oracle said its OpenAI infrastructure contract is fully funded",
-      "summary": "Oracle said its final capital raise secured the financing needed for the OpenAI contract, with its Abilene campus nearly complete and Shackelford fully permitted.",
-      "source": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
-      "sourceLabel": "Oracle",
+      "date": "2026-11-23",
+      "title": "Hyperscaler AI spending forecasts stop climbing",
+      "summary": "Wall Street analysts held capital-spending forecasts steady after earnings, signaling that AI infrastructure growth may depend increasingly on clearer monetization evidence.",
+      "source": "https://www.axios.com/2026/11/23/ai-spending-slowdown",
+      "sourceLabel": "Axios",
       "rating": 4,
-      "tags": ["Oracle", "OpenAI", "AI Infrastructure", "Data Centers", "Financing"]
+      "tags": ["Capital Spending", "Hyperscalers", "Markets", "Monetization"]
+    },
+    {
+      "category": "Business",
+      "date": "2026-11-27",
+      "title": "OpenAI countersues Apple in trade secrets dispute",
+      "summary": "OpenAI accused Apple of taking confidential device information and pressuring shared suppliers as competition intensifies around AI-enabled consumer hardware.",
+      "source": "https://au.investing.com/news/stock-market-news/openai-countersues-apple-for-stealing-trade-secrets-ft-reports-4799208",
+      "sourceLabel": "Reuters",
+      "rating": 4,
+      "tags": ["Legal", "Hardware", "Competition", "Trade Secrets"]
     },
     {
       "category": "Infrastructure",
-      "date": "2026-11-16",
-      "title": "Nvidia expanded Vera into a rack-scale CPU platform for scientific computing",
-      "summary": "The liquid-cooled platform links 192 Vera CPUs over Quantum-X800 InfiniBand and is planned from Dell, HPE, Lenovo, and Supermicro beginning in early 2027.",
-      "source": "https://nvidianews.nvidia.com/news/nvidia-expands-vera-cpu-platform-to-accelerate-scientific-discovery",
-      "sourceLabel": "Nvidia",
+      "date": "2026-11-23",
+      "title": "Applied Digital signs $5.4 billion hyperscaler lease",
+      "summary": "Applied Digital signed an 18-year lease for 150 megawatts of AI data center capacity, lifting its contracted base-term revenue above $41 billion.",
+      "source": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-26-054002/0001493152-26-054002.pdf",
+      "sourceLabel": "Applied Digital",
       "rating": 4,
-      "tags": ["Nvidia Vera", "HPC", "InfiniBand", "Rack Scale", "Agentic Science"]
+      "tags": ["Data Centers", "Capacity", "Hyperscalers", "Infrastructure"]
     },
     {
       "category": "Infrastructure",
-      "date": "2026-11-19",
-      "title": "Google selected Blue Origin for Project Suncatcher's first heavy-lift launch",
-      "summary": "A New Glenn launch targeted for early 2029 will deploy satellites with roughly one data center rack of compute each into sun-synchronous orbit.",
-      "source": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/",
-      "sourceLabel": "Google",
+      "date": "2026-11-27",
+      "title": "Trainium3 runs LTX-2.5 video generation near API speed",
+      "summary": "Hugging Face optimized LTX-2.5 across 32 Trainium3 NeuronCores to generate a 10-second audiovisual clip in 22 to 23 seconds after model loading.",
+      "source": "https://huggingface.co/blog/video-trainium3",
+      "sourceLabel": "Hugging Face",
       "rating": 4,
-      "tags": ["Project Suncatcher", "Blue Origin", "Space Computing", "Solar Power", "AI Infrastructure"]
+      "tags": ["Trainium3", "Video Generation", "Inference", "Optimization"]
     },
     {
       "category": "Policy",
-      "date": "2026-11-20",
-      "title": "Senate Democrats debated a select committee to accelerate AI regulation",
-      "summary": "The proposal would consolidate work on safeguards as lawmakers consider data center rules, third-party evaluations, safety standards, monitoring, and research.",
-      "source": "https://apnews.com/article/artificial-intelligence-congress-schumer-senate-047d0ab21237984701decd9ed5ced403",
-      "sourceLabel": "Associated Press",
+      "date": "2026-11-24",
+      "title": "New York pauses AI chatbot toy sales for five years",
+      "summary": "New York enacted a five-year moratorium on manufacturing, distributing, and selling children's toys with embedded AI chatbots, effective after 90 days.",
+      "source": "https://www.wxxinews.org/new-york-public-news-network/2026-11-24/new-york-bans-ai-chatbot-toys",
+      "sourceLabel": "New York Public News Network",
       "rating": 4,
-      "tags": ["U.S. Congress", "AI Regulation", "AI Safety", "Data Centers", "Policy"]
+      "tags": ["Regulation", "Child Safety", "Chatbots", "New York"]
     },
     {
       "category": "Dev Tools",
-      "date": "2026-11-17",
-      "title": "GitHub Copilot code review added adaptive effort and secret detection",
-      "summary": "Copilot can now vary review depth by pull-request risk, use related public repositories for context, and flag both known-format and AI-detected secrets.",
-      "source": "https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more/",
-      "sourceLabel": "GitHub",
+      "date": "2026-11-23",
+      "title": "Claude Ship automates pull request review and repair",
+      "summary": "Anthropic launched Claude Ship in beta with agents that review pull requests, repair failures and conflicts, and apply repository-defined approval policies.",
+      "source": "https://claude.com/resources/articles/introducing-claude-ship",
+      "sourceLabel": "Anthropic",
       "rating": 5,
-      "tags": ["GitHub Copilot", "Code Review", "Secret Detection", "Cross-Repository", "Developer Security"]
+      "tags": ["Claude Code", "Code Review", "Pull Requests", "Agents"]
+    },
+    {
+      "category": "Dev Tools",
+      "date": "2026-11-24",
+      "title": "Codex CLI 0.172 adds lazy MCP startup and per-tool approvals",
+      "summary": "OpenAI's Codex CLI release adds deferred startup for eligible MCP servers, tool-specific approval reviewers, task navigation, and stronger remote-session recovery.",
+      "source": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+      "sourceLabel": "OpenAI GitHub",
+      "rating": 4,
+      "tags": ["Codex", "MCP", "Approvals", "CLI"]
     },
     {
       "category": "Agents",
-      "date": "2026-11-19",
-      "title": "Amazon Bedrock AgentCore adopted Strands defaults and lifecycle hooks",
-      "summary": "The managed harness added planning, web retrieval, filesystem and delegation tools plus deterministic checkpoints that can allow, deny, or record agent actions.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks/",
-      "sourceLabel": "AWS",
-      "rating": 5,
-      "tags": ["Amazon Bedrock", "AgentCore", "Strands", "Lifecycle Hooks", "Agent Governance"]
-    },
-    {
-      "category": "Dev Tools",
-      "date": "2026-11-17",
-      "title": "GitHub Copilot Evals entered public preview",
-      "summary": "The local evaluation tool lets builders create repeatable tests for skills, agents, and MCP tools, inspect failures, and compare behavior before and after changes.",
-      "source": "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview/",
-      "sourceLabel": "GitHub",
-      "rating": 5,
-      "tags": ["GitHub Copilot", "Evals", "Agent Skills", "MCP", "Regression Testing"]
+      "date": "2026-11-26",
+      "title": "Hugging Face publishes a reproducible agent swarm workflow",
+      "summary": "Hugging Face released a practical multi-agent training example that compares communication gains against extra compute at matched budgets using TRL and Jobs.",
+      "source": "https://huggingface.co/blog/training-swarms",
+      "sourceLabel": "Hugging Face",
+      "rating": 4,
+      "tags": ["Multi-Agent", "TRL", "Evaluation", "Training"]
     }
   ]
 }
