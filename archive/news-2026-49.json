@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "updatedLabel": "December 5, 2026",
+    "dataDate": "2026-12-05",
+    "window": "Nov 29-Dec 5, 2026",
+    "themes": "Proactive Assistants Reach More Users, Open Models Target Efficient Deployment, AI Capital Meets Governance Scrutiny, Agent Harnesses Add Control and Durability"
+  },
+  "news": [
+    {
+      "category": "OpenAI",
+      "date": "2026-12-02",
+      "title": "OpenAI broadens access to proactive Dots",
+      "summary": "OpenAI expanded Dots to eligible ChatGPT Plus users and Pro users in Europe, adding an activity view and approved sign-in support for ongoing assistant tasks.",
+      "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceLabel": "OpenAI",
+      "rating": 5,
+      "tags": ["ChatGPT", "Proactive Agents", "Automation", "Identity"]
+    },
+    {
+      "category": "Amazon",
+      "date": "2026-12-01",
+      "title": "Amazon releases Ergo for coding and agentic work",
+      "summary": "Amazon introduced the open-weights Ergo reasoning model for software engineering and multistep agent workflows, served on Bedrock and available through Kiro.",
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "sourceLabel": "Amazon",
+      "rating": 5,
+      "tags": ["Ergo", "Open Weights", "Coding", "Bedrock"]
+    },
+    {
+      "category": "Platforms",
+      "date": "2026-12-04",
+      "title": "Qwen 4 brings multimodal intelligence on device",
+      "summary": "The Apache-2.0 Qwen4-35B-A3B model combines text, image, and video inputs with a one-million-token context window and broad local inference support.",
+      "source": "https://huggingface.co/blog/qwen4",
+      "sourceLabel": "Hugging Face",
+      "rating": 5,
+      "tags": ["Qwen 4", "Multimodal", "On-Device", "Open Models"]
+    },
+    {
+      "category": "Business",
+      "date": "2026-11-30",
+      "title": "Anthropic delays model training for safety work",
+      "summary": "Anthropic delayed pretraining its latest model from November to at least January while it strengthens security and alignment safeguards.",
+      "source": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+      "sourceLabel": "Associated Press",
+      "rating": 5,
+      "tags": ["Anthropic", "Model Training", "AI Safety", "Governance"]
+    },
+    {
+      "category": "Business",
+      "date": "2026-12-04",
+      "title": "Cognition raises over $3 billion at $78 billion valuation",
+      "summary": "AI coding company Cognition said its latest round values it at $78 billion as its annualized revenue reaches $1.4 billion and Devin expands into security work.",
+      "source": "https://www.axios.com/2026/12/04/cognition-ai-coding-valuation",
+      "sourceLabel": "Axios",
+      "rating": 4,
+      "tags": ["Cognition", "Funding", "Devin", "AI Coding"]
+    },
+    {
+      "category": "Business",
+      "date": "2026-12-04",
+      "title": "Nvidia delays quarterly filing amid control investigation",
+      "summary": "Nvidia missed an SEC filing deadline after identifying material weaknesses in financial-reporting controls while reviewing executive conduct and controlled-chip shipments.",
+      "source": "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270",
+      "sourceLabel": "Associated Press",
+      "rating": 4,
+      "tags": ["Nvidia", "SEC", "Governance", "Export Controls"]
+    },
+    {
+      "category": "Infrastructure",
+      "date": "2026-12-01",
+      "title": "Trainium3SR moves AI decode onto SRAM",
+      "summary": "Amazon unveiled Trainium3SR, pairing Trainium3 with an SRAM-based decode chip that runs Ergo at up to 2,200 output tokens per second in limited preview.",
+      "source": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "sourceLabel": "Amazon",
+      "rating": 5,
+      "tags": ["Trainium3SR", "Inference", "SRAM", "AWS"]
+    },
+    {
+      "category": "Infrastructure",
+      "date": "2026-12-03",
+      "title": "Nvidia maps five networks into one AI computer",
+      "summary": "Nvidia detailed a five-layer networking design spanning NVLink, Spectrum-X, InfiniBand, BlueField, and agent traffic to operate distributed AI factories as one system.",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "sourceLabel": "NVIDIA",
+      "rating": 4,
+      "tags": ["AI Factories", "Networking", "NVLink", "BlueField"]
+    },
+    {
+      "category": "Policy",
+      "date": "2026-12-04",
+      "title": "Tech leaders back ten principles for responsible AI",
+      "summary": "The Ditchley Foundation published ten principles calling for safe, honest, transparent AI under human control after talks with major labs, government, and academia.",
+      "source": "https://apnews.com/article/king-charles-iii-royals-ai-5f2f92509d12c167bd21d9f0964b2625",
+      "sourceLabel": "Associated Press",
+      "rating": 4,
+      "tags": ["AI Safety", "Governance", "Transparency", "United Kingdom"]
+    },
+    {
+      "category": "Agents",
+      "date": "2026-12-01",
+      "title": "Claude Managed Agents enter beta on Amazon Bedrock",
+      "summary": "Anthropic made Claude Managed Agents available in beta to Amazon Bedrock customers in supported regions for managed agent execution.",
+      "source": "https://claude.com/changelog",
+      "sourceLabel": "Anthropic",
+      "rating": 5,
+      "tags": ["Claude", "Managed Agents", "Bedrock", "Enterprise"]
+    },
+    {
+      "category": "Dev Tools",
+      "date": "2026-12-01",
+      "title": "IBM shows configuration can lift agent success rates",
+      "summary": "IBM Research improved CUGA's multihop success rate from 19% to 52.8% by changing reusable tool selection and execution configuration without changing the model.",
+      "source": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "sourceLabel": "IBM Research",
+      "rating": 4,
+      "tags": ["Agent Harnesses", "Tool Use", "Evaluation", "Open Source"]
+    },
+    {
+      "category": "Dev Tools",
+      "date": "2026-12-03",
+      "title": "AI SDK 7.1 adds steering and durable agent controls",
+      "summary": "Vercel released AI SDK 7.1 with new harness adapters, mid-turn Codex steering, tool search, sandboxed code mode, background batches, and durable tracing.",
+      "source": "https://vercel.com/blog/ai-sdk-7-1",
+      "sourceLabel": "Vercel",
+      "rating": 5,
+      "tags": ["AI SDK", "Agent Harnesses", "Tool Search", "Durability"]
+    }
+  ]
+}
